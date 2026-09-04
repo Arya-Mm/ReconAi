@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed": "#001f2a", "secondary-container": "#a1e0fd", "on-tertiary-container": "#847fff", "surface-container-lowest": "#ffffff", "surface-container-highest": "#dae2fd", "error": "#ba1a1a", "error-container": "#ffdad6", "on-primary-fixed-variant": "#314863", "on-primary-fixed": "#011d35", "on-primary": "#ffffff", "inverse-surface": "#283044", "tertiary-container": "#19008b", "surface-container": "#eaedff", "tertiary-fixed-dim": "#c3c0ff", "outline": "#74777e", "primary-fixed-dim": "#b0c9e8", "on-secondary": "#ffffff", "surface-bright": "#faf8ff", "surface-container-low": "#f2f3ff", "on-tertiary-fixed-variant": "#372abf", "secondary-fixed": "#bde9ff", "inverse-primary": "#b0c9e8", "on-surface": "#131b2e", "primary-container": "#0f2942", "surface": "#faf8ff", "on-tertiary": "#ffffff", "primary-fixed": "#d1e4ff", "tertiary": "#0a0050", "inverse-on-surface": "#eef0ff", "background": "#faf8ff", "outline-variant": "#c3c6ce", "surface-tint": "#49607c", "surface-dim": "#d2d9f4", "on-error-container": "#93000a", "on-secondary-fixed-variant": "#004d64", "on-background": "#131b2e", "on-error": "#ffffff", "on-primary-container": "#7991af", "surface-variant": "#dae2fd", "on-secondary-container": "#1c657e", "surface-container-high": "#e2e7ff", "secondary": "#1e667f", "primary": "#001428", "tertiary-fixed": "#e3dfff", "on-surface-variant": "#43474d", "secondary-fixed-dim": "#90cfec", "on-tertiary-fixed": "#100069" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-md": "0.75rem", "gutter-compact": "1rem", "table-cell-px": "0.75rem", "space-base": "1rem", "toolbar-height": "2.5rem", "space-2xs": "0.125rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-lg": "1.25rem", "gutter-desktop": "1.5rem", "space-xl": "1.5rem", "space-2xl": "2rem", "space-3xl": "3rem", "table-cell-py": "0.375rem", "header-height": "3.25rem" }, "fontFamily": { "headline-md": ["Geist"], "body-lg": ["Inter"], "headline-sm": ["Geist"], "body-md": ["Inter"], "display": ["Geist"], "label-md": ["Geist"], "body-sm": ["Inter"], "label-sm": ["Geist"], "code-mono": ["JetBrains Mono"], "numeric-data-sm": ["Geist"], "headline-lg": ["Geist"], "numeric-data-lg": ["Geist"], "numeric-data-md": ["Geist"] }, "fontSize": { "headline-md": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-sm": ["15px", { "lineHeight": "20px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-md": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "display": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "500" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }], "code-mono": ["11px", { "lineHeight": "14px", "fontWeight": "400" }], "numeric-data-sm": ["12px", { "lineHeight": "14px", "letterSpacing": "0.00em", "fontWeight": "500" }], "headline-lg": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "numeric-data-lg": ["16px", { "lineHeight": "20px", "letterSpacing": "0.00em", "fontWeight": "600" }], "numeric-data-md": ["13px", { "lineHeight": "16px", "letterSpacing": "0.00em", "fontWeight": "500" }] } } } };</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased min-h-screen"><aside class="fixed left-0 top-0 h-full w-60 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col justify-between select-none"><div class="flex flex-col"><div class="h-header-height px-space-md border-b border-outline-variant flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="ReconAI Wordmark Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AEtjO1Vmu4LXLrAFKVxjDLyAyiLRJNRbKILM9vWzz_nB5FMtycJGFD7vu_TOjM2Qq2d2wTvRPGeP0OGTordW6XRUNlPPRZxD6vnirkRCJN6tL85uvsiBiXNrbBrkLMj6JbaZJZk_pZEeJjtcNTb5IY8LxM7OpY2SZ6zpPyRa-0ux4_1-Bx-lPlWe780qjSFCLRLgcLI2l0aRRoroDcYXAqtZY8YPn7gyqCjj43HNEKQjYNTWjukPlri--RXfGQ"/><span class="font-headline-sm text-headline-sm text-primary tracking-tight">ReconAI</span></div><span class="font-label-sm text-label-sm px-space-xs py-space-2xs rounded bg-surface-container-high text-on-surface-variant font-code-mono text-code-mono">v2.4</span></div><div class="p-space-md border-b border-outline-variant bg-surface-container-low"><div class="flex items-center justify-between mb-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Active Session</span><span class="flex items-center gap-1 font-label-sm text-label-sm text-secondary"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Completed</span></div><div class="font-code-mono text-code-mono text-on-surface font-semibold truncate">RCN-2026-041</div><div class="mt-space-xs flex items-center justify-between text-on-surface-variant"><span class="font-body-sm text-body-sm">Reconciled</span><span class="font-numeric-data-sm text-numeric-data-sm text-primary font-semibold">91.3%</span></div><div class="w-full bg-surface-container-highest h-1 rounded mt-1 overflow-hidden"><div class="bg-secondary h-1 rounded" style="width: 91.3%"></div></div></div><nav class="p-space-sm space-y-1" data-active-classes="bg-primary-container text-on-primary font-semibold"><a class="flex items-center justify-between px-space-sm py-table-cell-py rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="overview-results" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">dashboard</span><span class="font-label-md text-label-md">Overview / Results</span></div></a><a class="flex items-center justify-between px-space-sm py-table-cell-py rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reconciliation-run" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">sync_alt</span><span class="font-label-md text-label-md">Reconciliation</span></div></a><a class="flex items-center justify-between px-space-sm py-table-cell-py rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="exceptions" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">warning</span><span class="font-label-md text-label-md">Exceptions</span></div><span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-semibold">7</span></a><a class="flex items-center justify-between px-space-sm py-table-cell-py rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="audit-log" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">verified_user</span><span class="font-label-md text-label-md">Audit Log</span></div></a><a class="flex items-center justify-between px-space-sm py-table-cell-py rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="run-history" href="#"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[18px]">history</span><span class="font-label-md text-label-md">Run History</span></div></a></nav></div><div class="flex flex-col border-t border-outline-variant bg-surface-container-lowest"><div class="p-space-sm space-y-1"><a class="flex items-center gap-space-sm px-space-sm py-table-cell-py rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings-tolerances" href="#"><span class="material-symbols-outlined text-[18px]">tune</span><span class="font-label-md text-label-md">Settings & Tolerances</span></a><a class="flex items-center gap-space-sm px-space-sm py-table-cell-py rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="documentation-api" href="#"><span class="material-symbols-outlined text-[18px]">terminal</span><span class="font-label-md text-label-md">Documentation & API</span></a></div><div class="p-space-sm border-t border-outline-variant flex items-center gap-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="flex flex-col min-w-0"><span class="font-label-md text-label-md text-on-surface font-medium truncate">Priya Sharma</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Sr. Controller • HDFC/Razorpay</span></div></div></div></aside><div class="pl-60 flex flex-col min-h-screen"><header class="fixed top-0 left-60 right-0 h-header-height bg-surface-container-lowest border-b border-outline-variant z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs font-label-md text-label-md text-on-surface-variant"><span class="hover:text-on-surface cursor-pointer">Reconciliations</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="font-code-mono text-code-mono text-on-surface font-medium">Run RCN-2026-041</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="text-on-surface font-semibold">Overview</span></div><div class="h-4 w-px bg-outline-variant"></div><div class="flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant"><span class="material-symbols-outlined text-[14px]">schedule</span><span>04 Sep 2026, 21:12 IST</span></div></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-1.5 px-space-sm py-space-2xs rounded bg-surface-container-high border border-outline-variant"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span><span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Production • Ledger Core</span></div><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-2.5 text-outline text-[16px]">search</span><input class="h-8 w-64 pl-8 pr-12 rounded bg-surface-container-low border border-outline-variant font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary" placeholder="Search records, accounts, txn IDs..." type="text"/><kbd class="absolute right-2 font-code-mono text-code-mono px-1 py-0.5 bg-surface-container-lowest border border-outline-variant rounded text-on-surface-variant text-[10px]">⌘K</kbd></div><button class="w-8 h-8 rounded border border-outline-variant flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px]">notifications</span></button><div class="flex items-center"><button class="h-8 px-space-md rounded bg-primary text-on-primary font-label-md text-label-md flex items-center gap-1.5 hover:bg-primary-container transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">download</span><span>Export Report</span><span class="material-symbols-outlined text-[16px]">expand_more</span></button></div></div></header><main class="w-full pt-header-height bg-background flex-1"><div class="flex flex-col w-full">
+<div class="p-space-lg max-w-[1720px] mx-auto w-full space-y-space-md">
+<!-- Top Action & Context Header Bar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm bg-surface-container-lowest p-space-md rounded border border-outline-variant shadow-sm">
+<div class="space-y-space-2xs min-w-0">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Exceptions & Human Verification</span>
+<span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span>
+            7 Actionable
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1.5">
+<span>7 transactions requiring human adjudication</span>
+<span class="inline-block w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-code-mono text-code-mono font-medium text-error">₹37,520</span> total variance exposure
+          <span class="inline-block w-1 h-1 rounded-full bg-outline-variant"></span>
+<span>8.7% of run <span class="font-code-mono text-code-mono text-on-surface font-medium">RCN-2026-041</span></span>
+</p>
+</div>
+<div class="flex items-center flex-wrap gap-space-xs shrink-0">
+<button class="h-8 px-space-sm rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">description</span>
+<span>Export Exception Dossier</span>
+</button>
+<button class="h-8 px-space-sm rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-label-md text-label-md flex items-center gap-1.5 hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">auto_mode</span>
+<span>Run Rules Engine</span>
+</button>
+<button class="h-8 px-space-md rounded bg-primary-container text-on-primary font-label-md text-label-md flex items-center gap-1.5 hover:bg-primary transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[16px]">checklist_rtl</span>
+<span>Batch Resolve (Selected)</span>
+</button>
+</div>
+</div>
+<!-- Metric Strip -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm">
+<div class="bg-surface-container-lowest p-space-md rounded border border-outline-variant flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Unresolved Items</span>
+<span class="flex items-center gap-1 px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-code-mono text-code-mono font-semibold text-[10px]">P0 TRIAGE</span>
+</div>
+<div class="mt-space-xs flex items-baseline gap-2">
+<span class="font-numeric-data-lg text-[22px] leading-tight text-error font-semibold">7 Pending</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">of 81 total rows</span>
+</div>
+<div class="mt-space-xs text-[11px] font-body-sm text-on-surface-variant">Requires senior controller sign-off</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded border border-outline-variant flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Total Variance Exposure</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">account_balance</span>
+</div>
+<div class="mt-space-xs flex items-baseline gap-2">
+<span class="font-numeric-data-lg text-[22px] leading-tight text-on-surface font-semibold">₹37,520.00</span>
+</div>
+<div class="mt-space-xs text-[11px] font-body-sm text-on-surface-variant truncate">
+          ₹28,120 unposted gateway · ₹9,400 split delta
+        </div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded border border-outline-variant flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Auto-Match Floor</span>
+<span class="font-code-mono text-code-mono text-[11px] text-secondary font-medium">>= 80.0%</span>
+</div>
+<div class="mt-space-xs flex items-baseline gap-2">
+<span class="font-numeric-data-lg text-[22px] leading-tight text-on-surface font-semibold">80.0%</span>
+<span class="font-label-sm text-label-sm text-secondary">AI Boundary</span>
+</div>
+<div class="mt-space-xs text-[11px] font-body-sm text-on-surface-variant">Items below floor routed to manual desk</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded border border-outline-variant flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Review SLA Status</span>
+<span class="material-symbols-outlined text-[16px] text-secondary">timer</span>
+</div>
+<div class="mt-space-xs flex items-baseline gap-2">
+<span class="font-numeric-data-lg text-[22px] leading-tight text-secondary font-semibold">34m Remaining</span>
+</div>
+<div class="mt-space-xs text-[11px] font-body-sm text-on-surface-variant">Daily GL Close: 22:00 IST (Target < 4h)</div>
+</div>
+</div>
+<!-- Filter and Triage Toolbar -->
+<div class="bg-surface-container-lowest rounded border border-outline-variant p-space-sm space-y-space-xs">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm">
+<!-- Search & Filter Controls -->
+<div class="flex flex-wrap items-center gap-space-xs flex-1">
+<div class="relative flex items-center min-w-[260px] max-w-sm">
+<span class="material-symbols-outlined absolute left-2.5 text-outline text-[16px]">search</span>
+<input class="h-8 w-full pl-8 pr-3 rounded bg-surface-container-low border border-outline-variant font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container" placeholder="Filter exceptions by ID, counterparty, amount, UTR..." type="text"/>
+</div>
+<div class="flex items-center gap-1 border-l border-outline-variant pl-space-xs">
+<select class="h-8 px-2 rounded bg-surface-container-low border border-outline-variant font-label-md text-label-md text-on-surface focus:outline-none">
+<option>Confidence: All Tiers</option>
+<option>< 75% Critical</option>
+<option>< 60% Severe Ambiguity</option>
+</select>
+<select class="h-8 px-2 rounded bg-surface-container-low border border-outline-variant font-label-md text-label-md text-on-surface focus:outline-none">
+<option>Severity: All</option>
+<option>Critical (Exposure > ₹10k)</option>
+<option>Medium</option>
+<option>Low (< ₹1k)</option>
+</select>
+</div>
+</div>
+<div class="flex items-center gap-2 self-end lg:self-auto text-on-surface-variant font-body-sm text-body-sm">
+<span class="font-code-mono text-code-mono text-[11px] px-1.5 py-0.5 rounded bg-surface-container-high">Viewing 7 of 7 exceptions</span>
+<button class="h-7 w-7 rounded border border-outline-variant flex items-center justify-center hover:bg-surface-container-high text-on-surface-variant" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Category Filter Tabs -->
+<div class="flex items-center gap-1 overflow-x-auto pt-1 border-t border-outline-variant/60">
+<button class="h-7 px-space-sm rounded bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold flex items-center gap-1.5 shrink-0" type="button">
+<span>All Exceptions</span>
+<span class="px-1 py-0.2 rounded bg-surface-container-lowest/20 text-on-primary text-[10px]">7</span>
+</button>
+<button class="h-7 px-space-sm rounded hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1.5 shrink-0 transition-colors" type="button">
+<span>Ambiguous Match</span>
+<span class="px-1 py-0.2 rounded bg-surface-container-high text-on-surface-variant text-[10px]">3</span>
+</button>
+<button class="h-7 px-space-sm rounded hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1.5 shrink-0 transition-colors" type="button">
+<span>Amount Mismatch</span>
+<span class="px-1 py-0.2 rounded bg-surface-container-high text-on-surface-variant text-[10px]">2</span>
+</button>
+<button class="h-7 px-space-sm rounded hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1.5 shrink-0 transition-colors" type="button">
+<span>Date/Window Mismatch</span>
+<span class="px-1 py-0.2 rounded bg-surface-container-high text-on-surface-variant text-[10px]">1</span>
+</button>
+<button class="h-7 px-space-sm rounded hover:bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1.5 shrink-0 transition-colors" type="button">
+<span>Orphan Bank Credit</span>
+<span class="px-1 py-0.2 rounded bg-surface-container-high text-on-surface-variant text-[10px]">1</span>
+</button>
+</div>
+</div>
+<!-- Primary Layout: Master List & Adjudication Workdesk -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-md items-start">
+<!-- Left / Master: 7 Exception Items Table (5 Cols on XL) -->
+<div class="xl:col-span-5 bg-surface-container-lowest rounded border border-outline-variant overflow-hidden shadow-sm flex flex-col">
+<div class="px-space-md py-space-sm bg-surface-container-low border-b border-outline-variant flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface">Exception Queue</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sorted by exposure</span>
+</div>
+<span class="font-code-mono text-code-mono text-[11px] text-on-surface-variant">Press ↑ / ↓ to navigate</span>
+</div>
+<div class="divide-y divide-outline-variant/60 overflow-y-auto max-h-[820px]">
+<!-- Item 1 (ACTIVE / SELECTED) -->
+<div class="p-space-sm bg-surface-container-low border-l-4 border-primary-container cursor-pointer transition-colors relative" id="row-EXC-90220">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-1.5">
+<span class="font-code-mono text-code-mono font-semibold text-primary">EXC-90220</span>
+<span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">Critical</span>
+</div>
+<span class="font-numeric-data-md text-numeric-data-md font-semibold text-on-surface">₹12,500.00</span>
+</div>
+<div class="mt-1 font-body-sm text-body-sm font-medium text-on-surface truncate">Acme Tech Pvt Ltd</div>
+<div class="mt-1 flex items-center justify-between text-[11px] text-on-surface-variant">
+<span class="flex items-center gap-1 text-secondary">
+<span class="material-symbols-outlined text-[13px]">bolt</span>
+<span>AI Confidence 74.2%</span>
+</span>
+<span class="font-code-mono text-code-mono">GL vs NEFT Direct</span>
+</div>
+<p class="mt-1 text-[11px] text-on-surface-variant leading-snug line-clamp-1">
+              Direct NEFT bypass to Virtual Account without Razorpay capture link.
+            </p>
+</div>
+<!-- Item 2 -->
+<div class="p-space-sm hover:bg-surface-container-high/40 cursor-pointer transition-colors border-l-4 border-transparent" id="row-EXC-90234">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-1.5">
+<span class="font-code-mono text-code-mono font-semibold text-on-surface">EXC-90234</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">MDR Delta</span>
+</div>
+<span class="font-numeric-data-md text-numeric-data-md font-semibold text-on-surface">₹15,620.00</span>
+</div>
+<div class="mt-1 font-body-sm text-body-sm font-medium text-on-surface truncate">Flipkart Internet Pvt Ltd</div>
+<div class="mt-1 flex items-center justify-between text-[11px] text-on-surface-variant">
+<span class="text-error font-medium">₹380 Fee Variance</span>
+<span class="font-code-mono text-code-mono">Ledger ₹16,000</span>
+</div>
+<p class="mt-1 text-[11px] text-on-surface-variant leading-snug line-clamp-1">
+              Gateway net settlement mismatch with pre-agreed 2.0% MDR contract tier.
+            </p>
+</div>
+<!-- Item 3 -->
+<div class="p-space-sm hover:bg-surface-container-high/40 cursor-pointer transition-colors border-l-4 border-transparent" id="row-EXC-90239">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-1.5">
+<span class="font-code-mono text-code-mono font-semibold text-on-surface">EXC-90239</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">Missing Ref</span>
+</div>
+<span class="font-numeric-data-md text-numeric-data-md font-semibold text-on-surface">₹4,800.00</span>
+</div>
+<div class="mt-1 font-body-sm text-body-sm font-medium text-on-surface truncate">Swiggy Enterprise Ltd</div>
+<div class="mt-1 flex items-center justify-between text-[11px] text-on-surface-variant">
+<span class="text-on-surface-variant">HDFC Credit Unlinked</span>
+<span class="font-code-mono text-code-mono text-secondary">Candidate: Batch #8812</span>
+</div>
+<p class="mt-1 text-[11px] text-on-surface-variant leading-snug line-clamp-1">
+              Direct settlement credit lacks composite batch identifier in bank narration.
+            </p>
+</div>
+<!-- Item 4 -->
+<div class="p-space-sm hover:bg-surface-container-high/40 cursor-pointer transition-colors border-l-4 border-transparent" id="row-EXC-90241">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-1.5">
+<span class="font-code-mono text-code-mono font-semibold text-on-surface">EXC-90241</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">Split/Dup</span>
+</div>
+<span class="font-numeric-data-md text-numeric-data-md font-semibold text-on-surface">₹2,400.00</span>
+</div>
+<div class="mt-1 font-body-sm text-body-sm font-medium text-on-surface truncate">Zerodha Broking</div>
+<div class="mt-1 flex items-center justify-between text-[11px] text-on-surface-variant">
+<span class="text-secondary font-medium">2 credits of ₹1,200</span>
+<span class="font-code-mono text-code-mono">1 Ledger line</span>
+</div>
+<p class="mt-1 text-[11px] text-on-surface-variant leading-snug line-clamp-1">
+              Client split transaction across two separate IMPS rails within 12 seconds.
+            </p>
+</div>
+<!-- Item 5 -->
+<div class="p-space-sm hover:bg-surface-container-high/40 cursor-pointer transition-colors border-l-4 border-transparent" id="row-EXC-90245">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-1.5">
+<span class="font-code-mono text-code-mono font-semibold text-on-surface">EXC-90245</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">Date Boundary</span>
+</div>
+<span class="font-numeric-data-md text-numeric-data-md font-semibold text-on-surface">₹1,200.00</span>
+</div>
+<div class="mt-1 font-body-sm text-body-sm font-medium text-on-surface truncate">Delhivery Logistics</div>
+<div class="mt-1 flex items-center justify-between text-[11px] text-on-surface-variant">
+<span class="text-on-surface-variant">+4 days delta</span>
+<span class="font-code-mono text-code-mono">28 Aug vs 02 Sep</span>
+</div>
+<p class="mt-1 text-[11px] text-on-surface-variant leading-snug line-clamp-1">
+              Weekend clearing cutoff exceeded configured 72-hour window tolerance.
+            </p>
+</div>
+<!-- Item 6 -->
+<div class="p-space-sm hover:bg-surface-container-high/40 cursor-pointer transition-colors border-l-4 border-transparent" id="row-EXC-90248">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-1.5">
+<span class="font-code-mono text-code-mono font-semibold text-on-surface">EXC-90248</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">Refund Ghost</span>
+</div>
+<span class="font-numeric-data-md text-numeric-data-md font-semibold text-on-surface">₹750.00</span>
+</div>
+<div class="mt-1 font-body-sm text-body-sm font-medium text-on-surface truncate">Unposted Vendor Refund</div>
+<div class="mt-1 flex items-center justify-between text-[11px] text-on-surface-variant">
+<span class="text-error font-medium">Orphan Reversal</span>
+<span class="font-code-mono text-code-mono">RZP Webhook Lost</span>
+</div>
+<p class="mt-1 text-[11px] text-on-surface-variant leading-snug line-clamp-1">
+              Inward reversal has no active debit authorization linked in current ledger batch.
+            </p>
+</div>
+<!-- Item 7 -->
+<div class="p-space-sm hover:bg-surface-container-high/40 cursor-pointer transition-colors border-l-4 border-transparent" id="row-EXC-90250">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-1.5">
+<span class="font-code-mono text-code-mono font-semibold text-on-surface">EXC-90250</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-medium">Tolerance</span>
+</div>
+<span class="font-numeric-data-md text-numeric-data-md font-semibold text-on-surface">₹250.00</span>
+</div>
+<div class="mt-1 font-body-sm text-body-sm font-medium text-on-surface truncate">Khatabook Systems</div>
+<div class="mt-1 flex items-center justify-between text-[11px] text-on-surface-variant">
+<span class="text-on-surface-variant font-medium">₹0.20 Discrepancy</span>
+<span class="font-code-mono text-code-mono">₹249.80 vs ₹250.00</span>
+</div>
+<p class="mt-1 text-[11px] text-on-surface-variant leading-snug line-clamp-1">
+              Micro rounding truncation error during batch FX conversion pass.
+            </p>
+</div>
+</div>
+<div class="p-space-xs bg-surface-container-low border-t border-outline-variant flex items-center justify-between text-[11px] text-on-surface-variant px-space-md">
+<span>Batch Queue: <strong class="text-on-surface">7</strong> active items</span>
+<span>Auto-refresh: <strong>Active (15s)</strong></span>
+</div>
+</div>
+<!-- Right / Detail: Comprehensive Human Adjudication Panel (7 Cols on XL) -->
+<div class="xl:col-span-7 bg-surface-container-lowest rounded border border-outline-variant overflow-hidden shadow-sm flex flex-col space-y-space-md p-space-md">
+<!-- Panel Header with Metadata -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between pb-space-sm border-b border-outline-variant gap-space-xs">
+<div>
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-md text-headline-md text-on-surface">Human Adjudication Desk</span>
+<span class="font-code-mono text-code-mono text-[12px] px-1.5 py-0.5 rounded bg-surface-container-high text-primary font-semibold">EXC-90220</span>
+</div>
+<div class="mt-1 font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1.5">
+<span>Counterparty: <strong class="text-on-surface">Acme Tech Pvt Ltd</strong></span>
+<span>•</span>
+<span>Account: <strong class="text-on-surface font-code-mono text-code-mono">VA-HDFC-991042</strong></span>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<span class="inline-flex items-center gap-1 px-2 py-1 rounded bg-surface-container-high border border-outline-variant font-label-sm text-label-sm text-on-surface">
+<span class="material-symbols-outlined text-[14px] text-secondary">psychology</span>
+<span>AI Match: <strong class="font-code-mono text-code-mono">74.2%</strong></span>
+<span class="text-error font-medium">(Below 80% Floor)</span>
+</span>
+</div>
+</div>
+<!-- Issue Diagnostic Callout -->
+<div class="bg-surface-container-low rounded border border-outline-variant p-space-sm flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-secondary shrink-0 mt-0.5">info</span>
+<div class="space-y-0.5 text-body-sm">
+<div class="font-label-md text-label-md font-semibold text-on-surface">Root Cause: Payment Rail Deviation</div>
+<p class="text-on-surface-variant text-[12px] leading-relaxed">
+              Customer initiated direct NEFT bank transfer to your HDFC Virtual Clearing Account rather than checking out via Razorpay link. General Ledger expected Razorpay Settlement Webhook; direct bank statement received exact credit of ₹12,500.00 with normalized reference token matching Invoice <code class="font-code-mono text-code-mono bg-surface-container-lowest px-1 rounded border border-outline-variant text-on-surface">INV-2026-1842</code>.
+            </p>
+</div>
+</div>
+<!-- Source Comparison Diff Matrix (50/50 Dual Container Panel) -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Side-by-Side Verification Matrix</span>
+<span class="font-label-sm text-label-sm text-secondary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+              Field-level Fuzzy Comparison Active
+            </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm">
+<!-- Source A: Internal General Ledger -->
+<div class="bg-surface-container-low rounded border border-outline-variant p-space-sm space-y-space-xs">
+<div class="flex items-center justify-between pb-space-2xs border-b border-outline-variant">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-on-surface-variant">menu_book</span>
+                  Source A: Internal General Ledger
+                </span>
+<span class="font-code-mono text-code-mono text-[10px] px-1 rounded bg-surface-container-highest text-on-surface-variant">GL POSTING</span>
+</div>
+<div class="space-y-1.5 font-body-sm text-body-sm">
+<div class="flex justify-between py-1 border-b border-outline-variant/40">
+<span class="text-on-surface-variant text-[12px]">Invoice / Doc ID</span>
+<span class="font-code-mono text-code-mono font-medium text-on-surface">INV-2026-1842</span>
+</div>
+<div class="flex justify-between py-1 border-b border-outline-variant/40">
+<span class="text-on-surface-variant text-[12px]">Gross Amount</span>
+<span class="font-numeric-data-md text-numeric-data-md font-semibold text-on-surface">₹12,500.00</span>
+</div>
+<div class="flex justify-between py-1 border-b border-outline-variant/40">
+<span class="text-on-surface-variant text-[12px]">Booking Date</span>
+<span class="font-numeric-data-sm text-numeric-data-sm text-on-surface">04 Sep 2026, 16:45 IST</span>
+</div>
+<div class="flex justify-between py-1 border-b border-outline-variant/40">
+<span class="text-on-surface-variant text-[12px]">Client Name</span>
+<span class="text-on-surface font-medium">Acme Tech Pvt Ltd</span>
+</div>
+<div class="flex justify-between py-1 border-b border-outline-variant/40">
+<span class="text-on-surface-variant text-[12px]">Target Rail</span>
+<span class="text-on-surface font-code-mono text-code-mono text-[11px]">Razorpay PG Checkout</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="text-on-surface-variant text-[12px]">Status</span>
+<span class="px-1.5 py-0.2 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Pending Clearing</span>
+</div>
+</div>
+</div>
+<!-- Candidate 1 (Selected Suggested Match): Bank Credit -->
+<div class="bg-surface-container-lowest rounded border-2 border-secondary/60 p-space-sm space-y-space-xs relative shadow-sm">
+<div class="absolute -top-2.5 right-3 bg-secondary text-on-secondary px-2 py-0.5 rounded font-label-sm text-[10px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">check_circle</span>
+                Candidate 1 (AI Suggested • 74.2%)
+              </div>
+<div class="flex items-center justify-between pb-space-2xs border-b border-outline-variant">
+<span class="font-label-sm text-label-sm font-semibold text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px] text-secondary">account_balance</span>
+                  Direct Bank Credit (HDFC Core)
+                </span>
+<span class="font-code-mono text-code-mono text-[10px] px-1 rounded bg-secondary-container text-on-secondary-container">UTR MATCH</span>
+</div>
+<div class="space-y-1.5 font-body-sm text-body-sm">
+<div class="flex justify-between py-1 border-b border-outline-variant/40">
+<span class="text-on-surface-variant text-[12px]">Bank Reference</span>
+<span class="font-code-mono text-code-mono font-medium text-on-surface">NEFT-HDFC0000240-ACME</span>
+</div>
+<div class="flex justify-between py-1 border-b border-outline-variant/40">
+<span class="text-on-surface-variant text-[12px]">Amount Credited</span>
+<span class="font-numeric-data-md text-numeric-data-md font-semibold text-on-surface flex items-center gap-1">
+<span>₹12,500.00</span>
+<span class="material-symbols-outlined text-[14px] text-secondary" title="Exact Numeric Match">verified</span>
+</span>
+</div>
+<div class="flex justify-between py-1 border-b border-outline-variant/40">
+<span class="text-on-surface-variant text-[12px]">Statement Stamp</span>
+<span class="font-numeric-data-sm text-numeric-data-sm text-on-surface">04 Sep 2026, 17:10 IST <span class="text-[11px] text-on-surface-variant">(+25m)</span></span>
+</div>
+<div class="flex justify-between py-1 border-b border-outline-variant/40">
+<span class="text-on-surface-variant text-[12px]">Payer Raw String</span>
+<span class="font-code-mono text-code-mono text-on-surface font-semibold text-[11px]">ACMETECHPVT</span>
+</div>
+<div class="flex justify-between py-1 border-b border-outline-variant/40">
+<span class="text-on-surface-variant text-[12px]">Narration Field</span>
+<span class="font-code-mono text-code-mono text-on-surface text-[11px] truncate max-w-[190px]">NEFT-INVR1842-CORP-PAY</span>
+</div>
+<div class="flex justify-between py-1">
+<span class="text-on-surface-variant text-[12px]">Virtual Acc</span>
+<span class="font-code-mono text-code-mono text-[11px] text-on-surface">VA-HDFC-991042</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Field-Level Discrepancy Diagnostics & Fuzzy Scored Breakdown -->
+<div class="bg-surface-container-low rounded border border-outline-variant p-space-sm space-y-space-xs">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Field Determinism & Fuzzy Evidence</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-xs">
+<div class="bg-surface-container-lowest p-2 rounded border border-outline-variant flex flex-col justify-between">
+<span class="text-[11px] text-on-surface-variant font-label-md">Amount Equality</span>
+<div class="flex items-center justify-between mt-1">
+<span class="font-code-mono text-code-mono font-semibold text-primary">₹0.00 Delta</span>
+<span class="px-1 py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-[10px] font-semibold">100% Match</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded border border-outline-variant flex flex-col justify-between">
+<span class="text-[11px] text-on-surface-variant font-label-md">Counterparty Name</span>
+<div class="flex items-center justify-between mt-1">
+<span class="font-code-mono text-code-mono font-semibold text-on-surface text-[11px]">Levenshtein 88%</span>
+<span class="px-1 py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-[10px] font-semibold">High Match</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-2 rounded border border-outline-variant flex flex-col justify-between">
+<span class="text-[11px] text-on-surface-variant font-label-md">Reference Token</span>
+<div class="flex items-center justify-between mt-1">
+<span class="font-code-mono text-code-mono font-semibold text-on-surface text-[11px]">INVR1842 ↔ 1842</span>
+<span class="px-1 py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-[10px] font-semibold">91% Match</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Alternative Candidate 2 (Collapsed Accordion / Discarded Option) -->
+<div class="rounded border border-outline-variant overflow-hidden">
+<button class="w-full px-space-sm py-2 bg-surface-container-low flex items-center justify-between text-left hover:bg-surface-container-high/60 transition-colors" onclick="const p = document.getElementById('alt-candidate-panel'); p.classList.toggle('hidden');" type="button">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">alt_route</span>
+<span class="font-label-md text-label-md text-on-surface">Candidate 2: Razorpay Settlement Payout <code class="font-code-mono text-code-mono text-on-surface-variant">pay_N4x8K2</code> (Score: 38.1%)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-numeric-data-sm text-numeric-data-sm text-error">Net ₹12,205.00 (-₹295.00 fee)</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">expand_more</span>
+</div>
+</button>
+<div class="hidden p-space-sm bg-surface-container-lowest border-t border-outline-variant space-y-1 text-body-sm" id="alt-candidate-panel">
+<div class="flex justify-between text-on-surface-variant text-[12px]">
+<span>Discrepancy:</span>
+<span class="text-error font-medium">Fee mismatch and timestamp mismatch (03 Sep 2026, 23:14 IST).</span>
+</div>
+<p class="text-[11px] text-on-surface-variant leading-relaxed">
+              Automated heuristics ranked this lower because the payer registered is "Acme Digital Retails LLP", a different GSTIN entity under the parent holding.
+            </p>
+</div>
+</div>
+<!-- Responsible AI & Controller Assessment Note -->
+<div class="bg-surface-container-high/30 rounded border border-outline-variant p-space-sm flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary shrink-0 mt-0.5">verified_user</span>
+<div class="space-y-1">
+<div class="font-label-md text-label-md font-semibold text-primary">Controller Audit & Decision Protocol</div>
+<p class="text-on-surface-variant text-[11px] leading-relaxed">
+              System recommendation: <strong>Approve match between GL-INV-2026-1842 and HDFC Bank Credit UTR HDFC52026090400821</strong>. Auto-match suppressed because Razorpay webhook was absent, requiring controller manual confirmation. Applying this action will link both ledgers and mark the exception as resolved.
+            </p>
+</div>
+</div>
+<!-- Human Decision Actions Toolbar -->
+<div class="pt-space-xs border-t border-outline-variant space-y-space-xs">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<button class="h-9 px-space-md rounded bg-primary-container text-on-primary font-label-md text-label-md font-medium flex items-center gap-1.5 hover:bg-primary transition-colors shadow-sm" onclick="alert('Exception EXC-90220 approved and reconciled. Entry signed by Controller Priya Sharma.');" type="button">
+<span class="material-symbols-outlined text-[16px]">check</span>
+<span>Approve Match & Close Exception</span>
+</button>
+<button class="h-9 px-space-sm rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-label-md text-label-md flex items-center gap-1 hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">move_up</span>
+<span>Mark as Gateway Bypassed</span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="h-9 px-space-sm rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-label-md text-label-md flex items-center gap-1 hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">post_add</span>
+<span>Adjust Variance (₹0.00)</span>
+</button>
+<button class="h-9 px-space-sm rounded bg-surface-container-lowest border border-error/40 text-error font-label-md text-label-md flex items-center gap-1 hover:bg-error-container/40 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">cancel</span>
+<span>Reject Candidate</span>
+</button>
+</div>
+</div>
+<!-- Audit Signing Note -->
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant pt-1">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]">lock</span>
+<span>Signed by Controller: <strong class="text-on-surface">Priya Sharma</strong> (Staff ID #8841)</span>
+</span>
+<span class="font-code-mono text-code-mono text-[10px]">Hash: 8f9b...a109</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Manual Match Override Modal Placeholder / Drawer Component (Collapsible Inline Helper) -->
+<div class="bg-surface-container-lowest rounded border border-outline-variant p-space-md flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px] text-primary">search_insights</span>
+</div>
+<div>
+<div class="font-label-md text-label-md font-semibold text-on-surface">Unmatched or Missing Transactions?</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Query global ledger archives with fuzzy UTR, IMPS sequence IDs, or customer GSTIN to force-pair transactions.</div>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="h-8 px-space-sm rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors" type="button">
+          Browse Unposted Credits (14)
+        </button>
+<button class="h-8 px-space-sm rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors" type="button">
+          Manual Journal Entry
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple interactive selection handler for exceptions list
+  document.querySelectorAll('[id^="row-EXC-"]').forEach(row => {
+    row.addEventListener('click', function() {
+      document.querySelectorAll('[id^="row-EXC-"]').forEach(r => {
+        r.classList.remove('bg-surface-container-low', 'border-primary-container');
+        r.classList.add('border-transparent');
+      });
+      this.classList.add('bg-surface-container-low', 'border-primary-container');
+      this.classList.remove('border-transparent');
+    });
+  });
+</script></main></div></body></html>

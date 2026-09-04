@@ -1,0 +1,26 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Output
+data/
+videos/
+*.csv
+*.webm
+*.mp4
+
+# Editor / Agent directories
+.agents/
+.claude/
+.vscode/
+.idea/
